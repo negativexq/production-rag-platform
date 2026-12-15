@@ -1,5 +1,7 @@
 # Production RAG Platform
 
+**Case study:** [omerfkoc.dev/projects/production-rag-platform](https://omerfkoc.dev/projects/production-rag-platform)
+
 A PDF Q&A system with page/paragraph-level citations, hybrid search (dense +
 sparse), cross-encoder reranking, and OpenTelemetry tracing — an
 enterprise-style production architecture.
